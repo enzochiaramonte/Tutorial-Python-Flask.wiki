@@ -1,17 +1,17 @@
 Neste tutorial, será implementado o cache em uma aplicação REST usando Python e Flask. O objetivo é entender os benefícios do cache, suas limitações e como ele pode ser utilizado para melhorar o desempenho de APIs REST.
 
-**Tecnologias Utilizadas**
+**Tecnologias Utilizadas**:
 Python 
 Flask
 Flask-Caching (extensão Flask para caching)
 HTTP Cache Headers
 
-**Pré-requisito**
+**Pré-requisito**:
 Instalação do Python e Flask no sistema:
 
 pip install Flask Flask-Caching
 
-**Implementação**
+**Implementação**:
 Criação de uma aplicação de lista de tarefas que fornece uma API REST para criar, listar e deletar tarefas. E será implementado o cache para melhorar o desempenho da API.
 
 **Passo 1: Configuração da Aplicação**
