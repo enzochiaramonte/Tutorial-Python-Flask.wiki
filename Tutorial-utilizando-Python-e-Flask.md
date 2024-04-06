@@ -57,3 +57,7 @@ Utilize uma ferramenta como Postman ou cURL para testar as endpoints da API:
 GET /tasks: Obter todas as tarefas.
 POST /tasks: Criar uma nova tarefa.
 DELETE /tasks/{index}: Deletar uma tarefa específica pelo índice.
+
+Neste tutorial, foi implementado um sistema de cache em uma aplicação REST utilizando Python e Flask, e a ideia central foi explorar como o cache pode melhorar o desempenho da API, reduzindo o tempo de resposta e a carga do servidor. Além disso, foi explorado como configurar e utilizar a extensão Flask-Caching para implementar cache de forma simples e eficaz.
+
+Algumas dificuldades encontradas foram limitações do cache, como a necessidade de invalidação adequada do cache para garantir a consistência dos dados e isso é um problema já que é essencial encontrar um equilíbrio entre o uso do cache e a atualização oportuna dos dados para obter os melhores resultados em sua aplicação. E a solução encontrada para essas dificuldades foi fazer alterações na aplicação, como ajustar os tempos de expiração do cache ou adicionar mais endpoints, dessa forma o desempenho e o comportamento do cache foram mais eficazes.
